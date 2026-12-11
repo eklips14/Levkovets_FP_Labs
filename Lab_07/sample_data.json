@@ -1,0 +1,11 @@
+[
+  {"name": "  olena kovalenko ", "country": "ukr", "points": 95.5, "penalties": 2.0, "age": 22},
+  {"name": "anna schmidt", "country": "GER", "points": 92.0, "penalties": 0.5, "age": 25},
+  {"name": "marta nowak", "country": "pol", "points": 90.0, "penalties": 0.0, "age": 19},
+  {"name": "lukas weber", "country": "ger", "points": 97.0, "penalties": 6.5, "age": 28},
+  {"name": "iryna bondar", "country": "UKR", "points": 88.5, "penalties": 1.5, "age": 17},
+  {"name": "tomasz zielinski", "country": "POL", "points": 91.0, "penalties": 3.0, "age": 24},
+  {"name": "sofia rossi", "country": "ita", "points": 93.5, "penalties": 1.0, "age": 15},
+  {"name": "maksym tkachenko", "country": "ukr", "points": 89.0, "penalties": 0.0, "age": 21},
+  {"name": "giulia bianchi", "country": "ITA", "points": 86.0, "penalties": 2.5, "age": 30}
+]
